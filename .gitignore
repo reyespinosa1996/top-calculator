@@ -1,0 +1,11 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Logs and dependencies (not used here, but kept clean)
+node_modules/
+npm-debug.log*
