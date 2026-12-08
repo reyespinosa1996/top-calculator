@@ -19,6 +19,10 @@ No `eval()`, no `new Function()` — all expression handling is written by hand.
 - Full keyboard support
 - Accessible buttons and a live display
 
+## Design
+
+The UI is themed with [The Odin Project](https://www.theodinproject.com/)'s palette: deep slate backgrounds (`#101828`, `#1E2939`) paired with Odin gold (`#CE973E`, `#E3B261`, `#A9792B`). Operators and the equals key carry the gold accent, while digits and function keys stay in slate.
+
 ## Usage
 
 Open `index.html` in your browser. That's it — no build step.
